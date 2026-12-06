@@ -61,7 +61,7 @@ Steam 游戏历史最低价格：在 Steam 商店页与愿望单显示历史最�
 </tr>
 <tr>
 <td width="170"><a href="https://github.com/ZzicoChen/MusicTagStudio"><b>MusicTagStudio</b></a></td>
-<td>Windows 音乐标签批量编辑器（PySide6，v1.0 正式版）</td>
+<td>Windows 音乐标签批量编辑器（PySide6，v1.2 正式版）</td>
 <td width="140" align="center">🔵&nbsp;Python</td>
 <td width="130" align="center"><a href="https://github.com/ZzicoChen/MusicTagStudio/commits"><img src="https://img.shields.io/github/last-commit/ZzicoChen/MusicTagStudio?style=flat-square&color=3fb950&labelColor=1f2328" alt="Last commit"></a></td>
 </tr>
@@ -79,7 +79,7 @@ Steam 游戏历史最低价格：在 Steam 商店页与愿望单显示历史最�
 
 ## 🌱 最近在做
 
-- **MusicTagStudio** —— 本地音乐标签编辑器（PySide6，Windows x64），v1.0 已发正式版，继续抠边角体验
+- **MusicTagStudio** —— 本地音乐标签编辑器（PySide6，Windows x64），v1.2 已发正式版，继续抠边角体验
 - **Steam-SD** —— Steam 商店页 / 愿望单的历史最低价标记，纯用户脚本、零依赖
 - 折腾 Windows 个性化：任务栏美化、桌面小工具
 
@@ -107,8 +107,8 @@ Steam 游戏历史最低价格：在 Steam 商店页与愿望单显示历史最�
 <tr>
 <td width="170"><a href="https://github.com/ZzicoChen/仓库名"><b>仓库名</b></a></td>
 <td>描述</td>
-<td width="140" align="center">🔵&nbsp;语言</td>
-<td width="130" align="center"><a href="https://github.com/ZzicoChen/仓库名/commits"><img src="https://img.shields.io/github/last-commit/ZzicoChen/仓库名?style=flat-square&color=3fb950&labelColor=1f2328" alt="Last commit"></a></td>
+<td width="140" align="center">🔵&nbsp;Python</td>
+<td width="130" align="center"><a href="https://github.com/ZzicoChen/仓库名/commits"><img src="https://img.shields.io/github/last-commit/ZzicoChen/MusicTagStudio?style=flat-square&color=3fb950&labelColor=1f2328" alt="Last commit"></a></td>
 </tr>
 ============================================================
 -->
