@@ -18,6 +18,17 @@
 <tr>
 <td width="33%" valign="top">
 
+<a href="https://github.com/ZzicoChen/ZiMusic"><b>ZiMusic</b></a> &nbsp;<code>Public</code>
+
+Windows 可视化墙纸音乐播放器：本地曲库与多音源聚合、全屏逐字歌词、桌面歌词、音频效果器与自动更新。
+
+🔵 Electron &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Windows x64
+
+[下载](https://github.com/ZzicoChen/ZiMusic/releases/latest) &nbsp;|&nbsp; [说明](https://github.com/ZzicoChen/ZiMusic#readme)
+
+</td>
+<td width="33%" valign="top">
+
 <a href="https://github.com/ZzicoChen/MusicTagStudio"><b>MusicTagStudio</b></a> &nbsp;<code>Public</code>
 
 Windows 音乐标签批量编辑器：批量改标签、封面搜索与替换、歌词搜索 / 编码修正、跨源匹配、撤销备份；数据与缓存跟着程序文件夹走。
@@ -27,7 +38,7 @@ Windows 音乐标签批量编辑器：批量改标签、封面搜索与替换、
 [下载](https://github.com/ZzicoChen/MusicTagStudio/releases/latest) &nbsp;|&nbsp; [说明](https://github.com/ZzicoChen/MusicTagStudio#readme)
 
 </td>
-<td width="33%" valign="top">
+<td width="34%" valign="top">
 
 <a href="https://github.com/ZzicoChen/Steam-SD"><b>Steam-SD</b></a> &nbsp;<code>Public</code>
 
@@ -36,15 +47,6 @@ Steam 游戏历史最低价格：在 Steam 商店页与愿望单显示历史最�
 🔵 JavaScript &nbsp;·&nbsp; UserScript &nbsp;·&nbsp; 零依赖
 
 [说明](https://github.com/ZzicoChen/Steam-SD#readme)
-
-</td>
-<td width="34%" valign="top">
-
-<b>预留位</b> &nbsp;<code>Coming soon</code>
-
-下一个仓库上线后补到这里，版型已经留好位置。
-
-⚪ — &nbsp;·&nbsp; — &nbsp;·&nbsp; —
 
 </td>
 </tr>
