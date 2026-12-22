@@ -52,31 +52,6 @@ Steam 游戏历史最低价格：在 Steam 商店页与愿望单显示历史最�
 </tr>
 </table>
 
-## 📦 存储库
-
-<table>
-<tr>
-<th width="170" align="left">仓库</th>
-<th align="left">描述</th>
-<th width="140" align="center">语言</th>
-<th width="130" align="center">最近提交</th>
-</tr>
-<tr>
-<td width="170"><a href="https://github.com/ZzicoChen/MusicTagStudio"><b>MusicTagStudio</b></a></td>
-<td>Windows 音乐标签批量编辑器（PySide6，v1.2 正式版）</td>
-<td width="140" align="center">🔵&nbsp;Python</td>
-<td width="130" align="center"><a href="https://github.com/ZzicoChen/MusicTagStudio/commits"><img src="https://img.shields.io/github/last-commit/ZzicoChen/MusicTagStudio?style=flat-square&color=3fb950&labelColor=1f2328" alt="Last commit"></a></td>
-</tr>
-<tr>
-<td width="170"><a href="https://github.com/ZzicoChen/Steam-SD"><b>Steam-SD</b></a></td>
-<td>Steam 商店页 / 愿望单显示历史最低价</td>
-<td width="140" align="center">🔵&nbsp;JavaScript</td>
-<td width="130" align="center"><a href="https://github.com/ZzicoChen/Steam-SD/commits"><img src="https://img.shields.io/github/last-commit/ZzicoChen/Steam-SD?style=flat-square&color=3fb950&labelColor=1f2328" alt="Last commit"></a></td>
-</tr>
-</table>
-
-> 列表只收录我自己维护的仓库；Fork 与实验性项目放在 [Repositories](https://github.com/ZzicoChen?tab=repositories) 标签页里。
-
 ---
 
 ## 🌱 最近在做
