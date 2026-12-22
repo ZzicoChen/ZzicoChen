@@ -56,6 +56,7 @@ Steam 游戏历史最低价格：在 Steam 商店页与愿望单显示历史最�
 
 ## 🌱 最近在做
 
+- **MusicTagStudio** —— Windows 可视化墙纸音乐播放器 · 本地曲库、在线音源、桌面级歌词，v1.1.0 已发布。
 - **MusicTagStudio** —— 本地音乐标签编辑器（PySide6，Windows x64），v1.2 已发正式版，继续抠边角体验
 - **Steam-SD** —— Steam 商店页 / 愿望单的历史最低价标记，纯用户脚本、零依赖
 - 折腾 Windows 个性化：任务栏美化、桌面小工具
